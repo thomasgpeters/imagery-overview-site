@@ -165,7 +165,8 @@ body { margin: 0; }
 .ibs-top img { height: 52px; width: auto; display: block; }
 .ibs-top nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; font-size: 1rem; }
 .ibs-top a { color: #fff; text-decoration: none; padding: .3rem 0; }
-.ibs-top nav a:hover, .ibs-top nav a[aria-current] { text-decoration: underline; }
+.ibs-top nav a:hover { text-decoration: underline; }
+.ibs-top .back { font-weight: 500; }
 @media (max-width: 520px) { .ibs-top img { height: 40px; } .ibs-top .in { padding-block: .8rem; gap: .4rem 1rem; } .ibs-top nav { gap: .2rem 1rem; font-size: .95rem; } }
 .ibs-top a:focus-visible { outline: 2px solid #ffc93c; outline-offset: 3px; }
 </style>
@@ -173,9 +174,7 @@ body { margin: 0; }
 <body>
 <div class="ibs-top"><header class="in">
   <a href="https://thomasgpeters.github.io/imagery-business-systems-site/"><img src="assets/img/imagery-logo-white.png" alt="Imagery Business Systems"></a>
-  <nav aria-label="Imagery Business Systems">
-    <a href="https://thomasgpeters.github.io/imagery-business-systems-site/#applications">Applications</a><a href="https://thomasgpeters.github.io/imagery-business-systems-site/#tools">Tools</a><a href="https://thomasgpeters.github.io/imagery-business-systems-site/#rules">How we build</a><a href="./" aria-current="page">Overview</a>
-  </nav>
+  <nav aria-label="Imagery Business Systems"><a class="back" href="https://thomasgpeters.github.io/imagery-business-systems-site/"><span aria-hidden="true">&larr;</span> Back to Imagery Business Systems</a></nav>
 </header></div>
 
 <div class="bar"><nav id="nav" aria-label="Sections">
