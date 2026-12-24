@@ -157,9 +157,26 @@ footer.foot { display: flex; gap: 20px; align-items: flex-start; }
 footer p { margin: 0 0 .6em; }
 footer { border-top: 1px solid var(--line); padding-top: 24px; color: var(--muted); font-size: 0.88rem; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body { margin: 0; }
+/* Company header, the same as the Imagery Business Systems front page: a fixed dark band in every theme. */
+.ibs-top { background: #071633; margin: 0 calc(-1 * var(--gutter)); }
+.ibs-top .in { max-width: 1180px; margin: 0 auto; padding: 1.1rem 16px; display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.6rem; }
+.ibs-top img { height: 52px; width: auto; display: block; }
+.ibs-top nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; font-size: 1rem; }
+.ibs-top a { color: #fff; text-decoration: none; padding: .3rem 0; }
+.ibs-top nav a:hover, .ibs-top nav a[aria-current] { text-decoration: underline; }
+@media (max-width: 520px) { .ibs-top img { height: 40px; } .ibs-top .in { padding-block: .8rem; gap: .4rem 1rem; } .ibs-top nav { gap: .2rem 1rem; font-size: .95rem; } }
+.ibs-top a:focus-visible { outline: 2px solid #ffc93c; outline-offset: 3px; }
 </style>
 </head>
 <body>
+<div class="ibs-top"><header class="in">
+  <a href="https://thomasgpeters.github.io/imagery-business-systems-site/"><img src="assets/img/imagery-logo-white.png" alt="Imagery Business Systems"></a>
+  <nav aria-label="Imagery Business Systems">
+    <a href="https://thomasgpeters.github.io/imagery-business-systems-site/#applications">Applications</a><a href="https://thomasgpeters.github.io/imagery-business-systems-site/#tools">Tools</a><a href="https://thomasgpeters.github.io/imagery-business-systems-site/#rules">How we build</a><a href="./" aria-current="page">Overview</a>
+  </nav>
+</header></div>
 
 <div class="bar"><nav id="nav" aria-label="Sections">
   <a href="#idea">The idea</a><a href="#ai">How AI is used</a><a href="#practice">Engineering practice</a><a href="#portfolio">Portfolio</a><a href="#screens">Screens</a><a href="#stack">Stack</a><a href="#recent">Recent work</a><a href="#limits">What is not done</a><a href="#dig">Dig in</a>
